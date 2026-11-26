@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# JetBrains / GoLand
+.idea/
+
+# Сгенерированные данные (создаются при запуске producer)
+data/events.jsonl
+
+# Локальные бинарники Go и логи
+app
+*.exe
